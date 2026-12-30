@@ -1,0 +1,1317 @@
+{
+ "experiment_id": "phase1b-recovery",
+ "started_at": "2026-12-30T07:27:53.942139+00:00",
+ "os": "Windows-11-10.0.26300-SP0",
+ "python": "3.12.10",
+ "smoke_only": false,
+ "config": {
+  "experiment_id": "phase1b-recovery",
+  "server_dir": "%LOCALAPPDATA%/Programs/Ollama/lib/ollama",
+  "server_exe": "llama-server.exe",
+  "server_sha256": "92a460dda6ca7c0f19d1ca638c3a28872f55106096f4dd1840afc4875883f1fd",
+  "vulkan_dll": "vulkan/ggml-vulkan.dll",
+  "vulkan_sha256": "455b67058941f61ab00101fc87a34bd8fe9b25e9c2f0cc196b3ef50ce58ca076",
+  "engine_commit": "868803eb5",
+  "model_path": "%USERPROFILE%/.ollama/models/blobs/sha256-a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f",
+  "model_sha256": "a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f",
+  "model_name": "qwen3:8b (Qwen3 8B, Q4_K_M)",
+  "port": 18471,
+  "common_args": [
+   "--ctx-size",
+   "2304",
+   "--parallel",
+   "1",
+   "--cache-type-k",
+   "f16",
+   "--cache-type-v",
+   "f16",
+   "--no-cache-prompt",
+   "--cache-ram",
+   "0",
+   "--spec-type",
+   "none",
+   "--no-ui",
+   "--offline",
+   "--log-verbosity",
+   "4"
+  ],
+  "profiles": {
+   "U128": {
+    "label": "explicit full GPU, microbatch 128",
+    "args": [
+     "--fit",
+     "off",
+     "--gpu-layers",
+     "99",
+     "--batch-size",
+     "2048",
+     "--ubatch-size",
+     "128",
+     "--flash-attn",
+     "on",
+     "--threads",
+     "8"
+    ],
+    "expected_gpu_layers": 37
+   },
+   "U256": {
+    "label": "explicit full GPU, microbatch 256",
+    "args": [
+     "--fit",
+     "off",
+     "--gpu-layers",
+     "99",
+     "--batch-size",
+     "2048",
+     "--ubatch-size",
+     "256",
+     "--flash-attn",
+     "on",
+     "--threads",
+     "8"
+    ],
+    "expected_gpu_layers": 37
+   },
+   "U512": {
+    "label": "explicit full GPU, microbatch 512",
+    "args": [
+     "--fit",
+     "off",
+     "--gpu-layers",
+     "99",
+     "--batch-size",
+     "2048",
+     "--ubatch-size",
+     "512",
+     "--flash-attn",
+     "on",
+     "--threads",
+     "8"
+    ],
+    "expected_gpu_layers": 37
+   }
+  },
+  "generated_tokens": 128,
+  "smoke": {
+   "profile": "U512",
+   "depth": 64,
+   "generated_tokens": 16
+  },
+  "warmup": [
+   {
+    "depth": 2048,
+    "generated_tokens": 16
+   },
+   {
+    "depth": 512,
+    "generated_tokens": 16
+   }
+  ],
+  "blocks": [
+   {
+    "profiles": [
+     "U128",
+     "U256",
+     "U512"
+    ],
+    "depths": [
+     512,
+     2048,
+     1024
+    ]
+   },
+   {
+    "profiles": [
+     "U256",
+     "U512",
+     "U128"
+    ],
+    "depths": [
+     1024,
+     512,
+     2048
+    ]
+   },
+   {
+    "profiles": [
+     "U512",
+     "U128",
+     "U256"
+    ],
+    "depths": [
+     2048,
+     1024,
+     512
+    ]
+   }
+  ],
+  "limits": {
+   "session_s": 1500,
+   "load_s": 120,
+   "request_s": 240,
+   "idle_wait_s": 180,
+   "pause_s": 10,
+   "min_start_ram_gib": 7.5,
+   "min_free_ram_gib": 2.0,
+   "max_start_vram_gib": 1.115,
+   "max_vram_gib": 6.5,
+   "max_process_shared_gib": 0.5,
+   "max_background_gpu_pct": 10.0,
+   "telemetry_silence_s": 20
+  },
+  "analysis": {
+   "practical_margin": 0.1,
+   "cliff_ratio": 1.5,
+   "max_drift": 0.1,
+   "min_blocks": 3
+  },
+  "authorization": "PHASE 1B RECOVERY BENCHMARK ON",
+  "note": "Capacity 2304: 4352 fails the admission rule at every idle level observed so far. The 6.5 GiB limit is unchanged.",
+  "admission": {
+   "projected_process_gib": 5.035,
+   "margin_gib": 0.35,
+   "observe_s": 60,
+   "min_samples": 20
+  }
+ },
+ "commands": {
+  "U128": "~\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model ~\\.ollama\\models\\blobs\\sha256-a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f --host 127.0.0.1 --port 18471 --ctx-size 2304 --parallel 1 --cache-type-k f16 --cache-type-v f16 --no-cache-prompt --cache-ram 0 --spec-type none --no-ui --offline --log-verbosity 4 --fit off --gpu-layers 99 --batch-size 2048 --ubatch-size 128 --flash-attn on --threads 8",
+  "U256": "~\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model ~\\.ollama\\models\\blobs\\sha256-a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f --host 127.0.0.1 --port 18471 --ctx-size 2304 --parallel 1 --cache-type-k f16 --cache-type-v f16 --no-cache-prompt --cache-ram 0 --spec-type none --no-ui --offline --log-verbosity 4 --fit off --gpu-layers 99 --batch-size 2048 --ubatch-size 256 --flash-attn on --threads 8",
+  "U512": "~\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model ~\\.ollama\\models\\blobs\\sha256-a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f --host 127.0.0.1 --port 18471 --ctx-size 2304 --parallel 1 --cache-type-k f16 --cache-type-v f16 --no-cache-prompt --cache-ram 0 --spec-type none --no-ui --offline --log-verbosity 4 --fit off --gpu-layers 99 --batch-size 2048 --ubatch-size 512 --flash-attn on --threads 8"
+ },
+ "status": "complete",
+ "stop_reason": null,
+ "finished_at": "2026-12-30T07:34:05.319736+00:00",
+ "execution_order": [
+  [
+   "smoke",
+   null,
+   "U512",
+   64
+  ],
+  [
+   "warmup",
+   1,
+   "U128",
+   2048
+  ],
+  [
+   "warmup",
+   1,
+   "U128",
+   512
+  ],
+  [
+   "measured",
+   1,
+   "U128",
+   512
+  ],
+  [
+   "measured",
+   1,
+   "U128",
+   2048
+  ],
+  [
+   "measured",
+   1,
+   "U128",
+   1024
+  ],
+  [
+   "warmup",
+   1,
+   "U256",
+   2048
+  ],
+  [
+   "warmup",
+   1,
+   "U256",
+   512
+  ],
+  [
+   "measured",
+   1,
+   "U256",
+   512
+  ],
+  [
+   "measured",
+   1,
+   "U256",
+   2048
+  ],
+  [
+   "measured",
+   1,
+   "U256",
+   1024
+  ],
+  [
+   "warmup",
+   1,
+   "U512",
+   2048
+  ],
+  [
+   "warmup",
+   1,
+   "U512",
+   512
+  ],
+  [
+   "measured",
+   1,
+   "U512",
+   512
+  ],
+  [
+   "measured",
+   1,
+   "U512",
+   2048
+  ],
+  [
+   "measured",
+   1,
+   "U512",
+   1024
+  ],
+  [
+   "warmup",
+   2,
+   "U256",
+   2048
+  ],
+  [
+   "warmup",
+   2,
+   "U256",
+   512
+  ],
+  [
+   "measured",
+   2,
+   "U256",
+   1024
+  ],
+  [
+   "measured",
+   2,
+   "U256",
+   512
+  ],
+  [
+   "measured",
+   2,
+   "U256",
+   2048
+  ],
+  [
+   "warmup",
+   2,
+   "U512",
+   2048
+  ],
+  [
+   "warmup",
+   2,
+   "U512",
+   512
+  ],
+  [
+   "measured",
+   2,
+   "U512",
+   1024
+  ],
+  [
+   "measured",
+   2,
+   "U512",
+   512
+  ],
+  [
+   "measured",
+   2,
+   "U512",
+   2048
+  ],
+  [
+   "warmup",
+   2,
+   "U128",
+   2048
+  ],
+  [
+   "warmup",
+   2,
+   "U128",
+   512
+  ],
+  [
+   "measured",
+   2,
+   "U128",
+   1024
+  ],
+  [
+   "measured",
+   2,
+   "U128",
+   512
+  ],
+  [
+   "measured",
+   2,
+   "U128",
+   2048
+  ],
+  [
+   "warmup",
+   3,
+   "U512",
+   2048
+  ],
+  [
+   "warmup",
+   3,
+   "U512",
+   512
+  ],
+  [
+   "measured",
+   3,
+   "U512",
+   2048
+  ],
+  [
+   "measured",
+   3,
+   "U512",
+   1024
+  ],
+  [
+   "measured",
+   3,
+   "U512",
+   512
+  ],
+  [
+   "warmup",
+   3,
+   "U128",
+   2048
+  ],
+  [
+   "warmup",
+   3,
+   "U128",
+   512
+  ],
+  [
+   "measured",
+   3,
+   "U128",
+   2048
+  ],
+  [
+   "measured",
+   3,
+   "U128",
+   1024
+  ],
+  [
+   "measured",
+   3,
+   "U128",
+   512
+  ],
+  [
+   "warmup",
+   3,
+   "U256",
+   2048
+  ],
+  [
+   "warmup",
+   3,
+   "U256",
+   512
+  ],
+  [
+   "measured",
+   3,
+   "U256",
+   2048
+  ],
+  [
+   "measured",
+   3,
+   "U256",
+   1024
+  ],
+  [
+   "measured",
+   3,
+   "U256",
+   512
+  ]
+ ],
+ "raw_sha256": {
+  "assessment.json": "c2e589cd3230d073d5a0ccd1ce42182869804bb1bcd5f6f9baae16992d5e5840",
+  "block1-U128.log": "42a2582af9a2aa2fb6eb4ecffda73f29275862476cd45263ac1bbf7947ddebc8",
+  "block1-U128.telemetry.json": "cc3caed23902f845101dbb97981adcd9aca997447a1efbe53be70ba60a8f74cf",
+  "block1-U256.log": "9ff74a08e0bafebc9750a7c3966928af974ca0c5b7c6eb3841e4b7275bf89a29",
+  "block1-U256.telemetry.json": "98d81a34da9e169d66e7c13039a7232130f669b785bdad46541e60bccfafe769",
+  "block1-U512.log": "43484c8596ca10cca4cb6687d3867946af8dbfd780fd51ba2ffc42d7abd31c3c",
+  "block1-U512.telemetry.json": "05722351e278b12fb9eb724c6680e40dea680127cfe2ed6ced45064888d0e04a",
+  "block2-U128.log": "c357346d4afccf83ca8e8fab51a729d9623cf1fb46f15b97a6d5f7f8cb5e54c3",
+  "block2-U128.telemetry.json": "c6e88400e9f275fa0dba9d10976e67696b1ac360833a5609673679e43f7875ea",
+  "block2-U256.log": "25ac31b971090961ea5fc82ba3362e35186f5379eb12eb5057bc8a3183e99b35",
+  "block2-U256.telemetry.json": "7230c2f0d7dcf37878607160b2821a78fe1c97ca0a17bb81f314aec25af54655",
+  "block2-U512.log": "af6e51bbe2d3de08b7f957a115bbcb11dd9d307b752aebe7500dd663e67948d1",
+  "block2-U512.telemetry.json": "529d7397ce07398165bb5dd42cf6b2bf74ca9581978860f041e570f48101adf2",
+  "block3-U128.log": "acf1ea2aeb27ab24341da6a3fc332c4fccbf8af908bf5424e89c6a02457f8261",
+  "block3-U128.telemetry.json": "8e6eeeac2b80547e9688560706db510280af5a6b6f12dc7753eb431ea869c0d4",
+  "block3-U256.log": "64cdd2d6d9c8c419273b32766dd5adc3e7f34bea0853ba668528774576c0173b",
+  "block3-U256.telemetry.json": "21ab82dcdc9ae86b6044ce16e5d1c0b83e12adfdd8f939e7bef830ccadf08f51",
+  "block3-U512.log": "4a387826faba890366288728909f18646f74f7b93856f9e8208ab7dc9d209e33",
+  "block3-U512.telemetry.json": "b48e2b004033f29ab23a58712d40fb367e14c968f1aead9a3732d2135168a4b3",
+  "results.jsonl": "e9ca4d08a5f55bfad9190783b307f0eedbc29b19460a62cb7645b7e536aa92cc",
+  "smoke-U512.log": "90a63d29197c7cb19007a10ac4e3ea55922b33ce0501f1ee508f5038fef2e3d5",
+  "smoke-U512.telemetry.json": "bede164a5e243665f3b618faa0330a21c87f5da81af8c1aa0ba2521ebd6a76cd"
+ },
+ "processes": [
+  {
+   "kind": "process",
+   "block": null,
+   "profile": "U512",
+   "load_s": 8.860000000000014,
+   "engine": {
+    "gpu_layers": 37,
+    "total_layers": 37,
+    "n_ctx": 2304,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "thread_lines": [
+     "0.00.108.211 I cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | Vulkan : NATIVE_FP8 = 1 | ",
+     "0.04.916.783 I cmn          init: llama threadpool init, n_threads = 8"
+    ],
+    "device_lines": [
+     "0.00.087.923 I cmn  common_param:   - Vulkan0 : AMD Radeon RX 9060 XT (8144 MiB, 7275 MiB free)",
+     "0.00.160.223 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9060 XT) (unknown id) - 7270 MiB free",
+     "0.03.354.284 I load_tensors:      Vulkan0 model buffer size =  4643.78 MiB",
+     "0.04.886.151 I llama_kv_cache:    Vulkan0 KV buffer size =   324.00 MiB",
+     "0.04.916.666 I sched_reserve:    Vulkan0 compute buffer size =    90.26 MiB"
+    ],
+    "flash_attn_requested": "enabled",
+    "flash_attn_messages": [],
+    "buffers": [
+     [
+      "CPU_Mapped",
+      "model buffer size",
+      "333.84"
+     ],
+     [
+      "Vulkan0",
+      "model buffer size",
+      "4643.78"
+     ],
+     [
+      "Vulkan_Host",
+      "output buffer size",
+      "0.58"
+     ],
+     [
+      "Vulkan0",
+      "KV buffer size",
+      "324.00"
+     ],
+     [
+      "Vulkan0",
+      "compute buffer size",
+      "90.26"
+     ],
+     [
+      "Vulkan_Host",
+      "compute buffer size",
+      "42.27"
+     ]
+    ]
+   },
+   "machine_before": {
+    "time": 1798615743.8388646,
+    "free_ram_gib": 10.656,
+    "gpu_other_pct": 0.032010357058649054,
+    "gpu_process_pct": null,
+    "external_top": [
+     "program:323",
+     "program:82",
+     "program:76",
+     "program:70",
+     "program:68"
+    ],
+    "vram_total": 731172864,
+    "ram_process": 8192,
+    "shared_process": null,
+    "vram_process": null,
+    "gpu_clock_mhz": 0,
+    "mem_clock_mhz": 31,
+    "gpu_temp_c": 31,
+    "mem_temp_c": 30,
+    "hotspot_temp_c": 33,
+    "asic_power_w": null,
+    "board_power_w": 5
+   }
+  },
+  {
+   "kind": "process",
+   "block": 1,
+   "profile": "U128",
+   "load_s": 6.187999999999988,
+   "engine": {
+    "gpu_layers": 37,
+    "total_layers": 37,
+    "n_ctx": 2304,
+    "n_batch": 2048,
+    "n_ubatch": 128,
+    "thread_lines": [
+     "0.00.104.544 I cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | Vulkan : NATIVE_FP8 = 1 | ",
+     "0.04.825.392 I cmn          init: llama threadpool init, n_threads = 8"
+    ],
+    "device_lines": [
+     "0.00.084.322 I cmn  common_param:   - Vulkan0 : AMD Radeon RX 9060 XT (8144 MiB, 7275 MiB free)",
+     "0.00.149.233 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9060 XT) (unknown id) - 7270 MiB free",
+     "0.03.288.125 I load_tensors:      Vulkan0 model buffer size =  4643.78 MiB",
+     "0.04.807.112 I llama_kv_cache:    Vulkan0 KV buffer size =   324.00 MiB",
+     "0.04.825.256 I sched_reserve:    Vulkan0 compute buffer size =    22.57 MiB"
+    ],
+    "flash_attn_requested": "enabled",
+    "flash_attn_messages": [],
+    "buffers": [
+     [
+      "CPU_Mapped",
+      "model buffer size",
+      "333.84"
+     ],
+     [
+      "Vulkan0",
+      "model buffer size",
+      "4643.78"
+     ],
+     [
+      "Vulkan_Host",
+      "output buffer size",
+      "0.58"
+     ],
+     [
+      "Vulkan0",
+      "KV buffer size",
+      "324.00"
+     ],
+     [
+      "Vulkan0",
+      "compute buffer size",
+      "22.57"
+     ],
+     [
+      "Vulkan_Host",
+      "compute buffer size",
+      "10.57"
+     ]
+    ]
+   },
+   "machine_before": {
+    "time": 1798615770.0510702,
+    "free_ram_gib": 11.069,
+    "gpu_other_pct": 0.033094013129329844,
+    "gpu_process_pct": null,
+    "external_top": [
+     "program:323",
+     "program:82",
+     "program:76",
+     "program:70",
+     "program:68"
+    ],
+    "vram_total": 731172864,
+    "ram_process": 8192,
+    "shared_process": null,
+    "vram_process": null,
+    "gpu_clock_mhz": 0,
+    "mem_clock_mhz": 12,
+    "gpu_temp_c": 32,
+    "mem_temp_c": 30,
+    "hotspot_temp_c": 33,
+    "asic_power_w": null,
+    "board_power_w": 4
+   }
+  },
+  {
+   "kind": "process",
+   "block": 1,
+   "profile": "U256",
+   "load_s": 6.156000000000006,
+   "engine": {
+    "gpu_layers": 37,
+    "total_layers": 37,
+    "n_ctx": 2304,
+    "n_batch": 2048,
+    "n_ubatch": 256,
+    "thread_lines": [
+     "0.00.112.060 I cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | Vulkan : NATIVE_FP8 = 1 | ",
+     "0.04.900.553 I cmn          init: llama threadpool init, n_threads = 8"
+    ],
+    "device_lines": [
+     "0.00.092.625 I cmn  common_param:   - Vulkan0 : AMD Radeon RX 9060 XT (8144 MiB, 7275 MiB free)",
+     "0.00.152.647 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9060 XT) (unknown id) - 7270 MiB free",
+     "0.03.361.702 I load_tensors:      Vulkan0 model buffer size =  4643.78 MiB",
+     "0.04.878.855 I llama_kv_cache:    Vulkan0 KV buffer size =   324.00 MiB",
+     "0.04.900.441 I sched_reserve:    Vulkan0 compute buffer size =    45.13 MiB"
+    ],
+    "flash_attn_requested": "enabled",
+    "flash_attn_messages": [],
+    "buffers": [
+     [
+      "CPU_Mapped",
+      "model buffer size",
+      "333.84"
+     ],
+     [
+      "Vulkan0",
+      "model buffer size",
+      "4643.78"
+     ],
+     [
+      "Vulkan_Host",
+      "output buffer size",
+      "0.58"
+     ],
+     [
+      "Vulkan0",
+      "KV buffer size",
+      "324.00"
+     ],
+     [
+      "Vulkan0",
+      "compute buffer size",
+      "45.13"
+     ],
+     [
+      "Vulkan_Host",
+      "compute buffer size",
+      "21.13"
+     ]
+    ]
+   },
+   "machine_before": {
+    "time": 1798615803.138274,
+    "free_ram_gib": 10.881,
+    "gpu_other_pct": 0.034275061672854476,
+    "gpu_process_pct": null,
+    "external_top": [
+     "program:329",
+     "program:82",
+     "program:76",
+     "program:70",
+     "program:68"
+    ],
+    "vram_total": 757571584,
+    "ram_process": 8192,
+    "shared_process": null,
+    "vram_process": null,
+    "gpu_clock_mhz": 3,
+    "mem_clock_mhz": 18,
+    "gpu_temp_c": 39,
+    "mem_temp_c": 44,
+    "hotspot_temp_c": 40,
+    "asic_power_w": null,
+    "board_power_w": 5
+   }
+  },
+  {
+   "kind": "process",
+   "block": 1,
+   "profile": "U512",
+   "load_s": 6.406999999999982,
+   "engine": {
+    "gpu_layers": 37,
+    "total_layers": 37,
+    "n_ctx": 2304,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "thread_lines": [
+     "0.00.100.416 I cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | Vulkan : NATIVE_FP8 = 1 | ",
+     "0.05.034.970 I cmn          init: llama threadpool init, n_threads = 8"
+    ],
+    "device_lines": [
+     "0.00.081.658 I cmn  common_param:   - Vulkan0 : AMD Radeon RX 9060 XT (8144 MiB, 7275 MiB free)",
+     "0.00.149.918 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9060 XT) (unknown id) - 7270 MiB free",
+     "0.03.359.942 I load_tensors:      Vulkan0 model buffer size =  4643.78 MiB",
+     "0.05.006.513 I llama_kv_cache:    Vulkan0 KV buffer size =   324.00 MiB",
+     "0.05.034.836 I sched_reserve:    Vulkan0 compute buffer size =    90.26 MiB"
+    ],
+    "flash_attn_requested": "enabled",
+    "flash_attn_messages": [],
+    "buffers": [
+     [
+      "CPU_Mapped",
+      "model buffer size",
+      "333.84"
+     ],
+     [
+      "Vulkan0",
+      "model buffer size",
+      "4643.78"
+     ],
+     [
+      "Vulkan_Host",
+      "output buffer size",
+      "0.58"
+     ],
+     [
+      "Vulkan0",
+      "KV buffer size",
+      "324.00"
+     ],
+     [
+      "Vulkan0",
+      "compute buffer size",
+      "90.26"
+     ],
+     [
+      "Vulkan_Host",
+      "compute buffer size",
+      "42.27"
+     ]
+    ]
+   },
+   "machine_before": {
+    "time": 1798615835.108598,
+    "free_ram_gib": 10.877,
+    "gpu_other_pct": 0.03581656892621069,
+    "gpu_process_pct": null,
+    "external_top": [
+     "program:329",
+     "program:82",
+     "program:76",
+     "program:70",
+     "program:68"
+    ],
+    "vram_total": 757571584,
+    "ram_process": 8192,
+    "shared_process": null,
+    "vram_process": null,
+    "gpu_clock_mhz": 4,
+    "mem_clock_mhz": 12,
+    "gpu_temp_c": 42,
+    "mem_temp_c": 50,
+    "hotspot_temp_c": 44,
+    "asic_power_w": null,
+    "board_power_w": 4
+   }
+  },
+  {
+   "kind": "process",
+   "block": 2,
+   "profile": "U256",
+   "load_s": 6.125,
+   "engine": {
+    "gpu_layers": 37,
+    "total_layers": 37,
+    "n_ctx": 2304,
+    "n_batch": 2048,
+    "n_ubatch": 256,
+    "thread_lines": [
+     "0.00.103.633 I cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | Vulkan : NATIVE_FP8 = 1 | ",
+     "0.04.872.787 I cmn          init: llama threadpool init, n_threads = 8"
+    ],
+    "device_lines": [
+     "0.00.084.458 I cmn  common_param:   - Vulkan0 : AMD Radeon RX 9060 XT (8144 MiB, 7275 MiB free)",
+     "0.00.151.777 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9060 XT) (unknown id) - 7270 MiB free",
+     "0.03.328.423 I load_tensors:      Vulkan0 model buffer size =  4643.78 MiB",
+     "0.04.851.184 I llama_kv_cache:    Vulkan0 KV buffer size =   324.00 MiB",
+     "0.04.872.663 I sched_reserve:    Vulkan0 compute buffer size =    45.13 MiB"
+    ],
+    "flash_attn_requested": "enabled",
+    "flash_attn_messages": [],
+    "buffers": [
+     [
+      "CPU_Mapped",
+      "model buffer size",
+      "333.84"
+     ],
+     [
+      "Vulkan0",
+      "model buffer size",
+      "4643.78"
+     ],
+     [
+      "Vulkan_Host",
+      "output buffer size",
+      "0.58"
+     ],
+     [
+      "Vulkan0",
+      "KV buffer size",
+      "324.00"
+     ],
+     [
+      "Vulkan0",
+      "compute buffer size",
+      "45.13"
+     ],
+     [
+      "Vulkan_Host",
+      "compute buffer size",
+      "21.13"
+     ]
+    ]
+   },
+   "machine_before": {
+    "time": 1798615867.3484564,
+    "free_ram_gib": 10.86,
+    "gpu_other_pct": 0.03325101723226315,
+    "gpu_process_pct": null,
+    "external_top": [
+     "program:329",
+     "program:82",
+     "program:76",
+     "program:70",
+     "program:68"
+    ],
+    "vram_total": 757571584,
+    "ram_process": 8192,
+    "shared_process": null,
+    "vram_process": null,
+    "gpu_clock_mhz": 1,
+    "mem_clock_mhz": 14,
+    "gpu_temp_c": 45,
+    "mem_temp_c": 46,
+    "hotspot_temp_c": 46,
+    "asic_power_w": null,
+    "board_power_w": 4
+   }
+  },
+  {
+   "kind": "process",
+   "block": 2,
+   "profile": "U512",
+   "load_s": 6.156000000000063,
+   "engine": {
+    "gpu_layers": 37,
+    "total_layers": 37,
+    "n_ctx": 2304,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "thread_lines": [
+     "0.00.101.688 I cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | Vulkan : NATIVE_FP8 = 1 | ",
+     "0.04.898.986 I cmn          init: llama threadpool init, n_threads = 8"
+    ],
+    "device_lines": [
+     "0.00.082.251 I cmn  common_param:   - Vulkan0 : AMD Radeon RX 9060 XT (8144 MiB, 7275 MiB free)",
+     "0.00.148.117 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9060 XT) (unknown id) - 7270 MiB free",
+     "0.03.348.927 I load_tensors:      Vulkan0 model buffer size =  4643.78 MiB",
+     "0.04.869.054 I llama_kv_cache:    Vulkan0 KV buffer size =   324.00 MiB",
+     "0.04.898.863 I sched_reserve:    Vulkan0 compute buffer size =    90.26 MiB"
+    ],
+    "flash_attn_requested": "enabled",
+    "flash_attn_messages": [],
+    "buffers": [
+     [
+      "CPU_Mapped",
+      "model buffer size",
+      "333.84"
+     ],
+     [
+      "Vulkan0",
+      "model buffer size",
+      "4643.78"
+     ],
+     [
+      "Vulkan_Host",
+      "output buffer size",
+      "0.58"
+     ],
+     [
+      "Vulkan0",
+      "KV buffer size",
+      "324.00"
+     ],
+     [
+      "Vulkan0",
+      "compute buffer size",
+      "90.26"
+     ],
+     [
+      "Vulkan_Host",
+      "compute buffer size",
+      "42.27"
+     ]
+    ]
+   },
+   "machine_before": {
+    "time": 1798615899.3384666,
+    "free_ram_gib": 10.87,
+    "gpu_other_pct": 0.03259694280397538,
+    "gpu_process_pct": null,
+    "external_top": [
+     "program:329",
+     "program:82",
+     "program:76",
+     "program:70",
+     "program:68"
+    ],
+    "vram_total": 757571584,
+    "ram_process": 8192,
+    "shared_process": null,
+    "vram_process": null,
+    "gpu_clock_mhz": 2,
+    "mem_clock_mhz": 14,
+    "gpu_temp_c": 46,
+    "mem_temp_c": 44,
+    "hotspot_temp_c": 48,
+    "asic_power_w": null,
+    "board_power_w": 4
+   }
+  },
+  {
+   "kind": "process",
+   "block": 2,
+   "profile": "U128",
+   "load_s": 6.140999999999963,
+   "engine": {
+    "gpu_layers": 37,
+    "total_layers": 37,
+    "n_ctx": 2304,
+    "n_batch": 2048,
+    "n_ubatch": 128,
+    "thread_lines": [
+     "0.00.101.956 I cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | Vulkan : NATIVE_FP8 = 1 | ",
+     "0.04.873.647 I cmn          init: llama threadpool init, n_threads = 8"
+    ],
+    "device_lines": [
+     "0.00.081.303 I cmn  common_param:   - Vulkan0 : AMD Radeon RX 9060 XT (8144 MiB, 7275 MiB free)",
+     "0.00.143.021 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9060 XT) (unknown id) - 7270 MiB free",
+     "0.03.337.026 I load_tensors:      Vulkan0 model buffer size =  4643.78 MiB",
+     "0.04.855.173 I llama_kv_cache:    Vulkan0 KV buffer size =   324.00 MiB",
+     "0.04.873.528 I sched_reserve:    Vulkan0 compute buffer size =    22.57 MiB"
+    ],
+    "flash_attn_requested": "enabled",
+    "flash_attn_messages": [],
+    "buffers": [
+     [
+      "CPU_Mapped",
+      "model buffer size",
+      "333.84"
+     ],
+     [
+      "Vulkan0",
+      "model buffer size",
+      "4643.78"
+     ],
+     [
+      "Vulkan_Host",
+      "output buffer size",
+      "0.58"
+     ],
+     [
+      "Vulkan0",
+      "KV buffer size",
+      "324.00"
+     ],
+     [
+      "Vulkan0",
+      "compute buffer size",
+      "22.57"
+     ],
+     [
+      "Vulkan_Host",
+      "compute buffer size",
+      "10.57"
+     ]
+    ]
+   },
+   "machine_before": {
+    "time": 1798615931.326041,
+    "free_ram_gib": 10.935,
+    "gpu_other_pct": 0.032967616522263904,
+    "gpu_process_pct": null,
+    "external_top": [
+     "program:329",
+     "program:82",
+     "program:76",
+     "program:70",
+     "program:68"
+    ],
+    "vram_total": 757571584,
+    "ram_process": 8192,
+    "shared_process": null,
+    "vram_process": null,
+    "gpu_clock_mhz": 20,
+    "mem_clock_mhz": 54,
+    "gpu_temp_c": 48,
+    "mem_temp_c": 56,
+    "hotspot_temp_c": 49,
+    "asic_power_w": null,
+    "board_power_w": 7
+   }
+  },
+  {
+   "kind": "process",
+   "block": 3,
+   "profile": "U512",
+   "load_s": 6.405999999999949,
+   "engine": {
+    "gpu_layers": 37,
+    "total_layers": 37,
+    "n_ctx": 2304,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "thread_lines": [
+     "0.00.107.933 I cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | Vulkan : NATIVE_FP8 = 1 | ",
+     "0.05.122.506 I cmn          init: llama threadpool init, n_threads = 8"
+    ],
+    "device_lines": [
+     "0.00.087.698 I cmn  common_param:   - Vulkan0 : AMD Radeon RX 9060 XT (8144 MiB, 7275 MiB free)",
+     "0.00.156.630 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9060 XT) (unknown id) - 7270 MiB free",
+     "0.03.549.626 I load_tensors:      Vulkan0 model buffer size =  4643.78 MiB",
+     "0.05.093.450 I llama_kv_cache:    Vulkan0 KV buffer size =   324.00 MiB",
+     "0.05.122.368 I sched_reserve:    Vulkan0 compute buffer size =    90.26 MiB"
+    ],
+    "flash_attn_requested": "enabled",
+    "flash_attn_messages": [],
+    "buffers": [
+     [
+      "CPU_Mapped",
+      "model buffer size",
+      "333.84"
+     ],
+     [
+      "Vulkan0",
+      "model buffer size",
+      "4643.78"
+     ],
+     [
+      "Vulkan_Host",
+      "output buffer size",
+      "0.58"
+     ],
+     [
+      "Vulkan0",
+      "KV buffer size",
+      "324.00"
+     ],
+     [
+      "Vulkan0",
+      "compute buffer size",
+      "90.26"
+     ],
+     [
+      "Vulkan_Host",
+      "compute buffer size",
+      "42.27"
+     ]
+    ]
+   },
+   "machine_before": {
+    "time": 1798615963.420437,
+    "free_ram_gib": 10.942,
+    "gpu_other_pct": 0.033818940676920234,
+    "gpu_process_pct": null,
+    "external_top": [
+     "program:329",
+     "program:82",
+     "program:76",
+     "program:70",
+     "program:68"
+    ],
+    "vram_total": 757571584,
+    "ram_process": 8192,
+    "shared_process": null,
+    "vram_process": null,
+    "gpu_clock_mhz": 3,
+    "mem_clock_mhz": 12,
+    "gpu_temp_c": 49,
+    "mem_temp_c": 58,
+    "hotspot_temp_c": 50,
+    "asic_power_w": null,
+    "board_power_w": 4
+   }
+  },
+  {
+   "kind": "process",
+   "block": 3,
+   "profile": "U128",
+   "load_s": 6.156999999999925,
+   "engine": {
+    "gpu_layers": 37,
+    "total_layers": 37,
+    "n_ctx": 2304,
+    "n_batch": 2048,
+    "n_ubatch": 128,
+    "thread_lines": [
+     "0.00.104.885 I cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | Vulkan : NATIVE_FP8 = 1 | ",
+     "0.04.864.676 I cmn          init: llama threadpool init, n_threads = 8"
+    ],
+    "device_lines": [
+     "0.00.086.205 I cmn  common_param:   - Vulkan0 : AMD Radeon RX 9060 XT (8144 MiB, 7275 MiB free)",
+     "0.00.156.481 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9060 XT) (unknown id) - 7270 MiB free",
+     "0.03.319.342 I load_tensors:      Vulkan0 model buffer size =  4643.78 MiB",
+     "0.04.846.505 I llama_kv_cache:    Vulkan0 KV buffer size =   324.00 MiB",
+     "0.04.864.578 I sched_reserve:    Vulkan0 compute buffer size =    22.57 MiB"
+    ],
+    "flash_attn_requested": "enabled",
+    "flash_attn_messages": [],
+    "buffers": [
+     [
+      "CPU_Mapped",
+      "model buffer size",
+      "333.84"
+     ],
+     [
+      "Vulkan0",
+      "model buffer size",
+      "4643.78"
+     ],
+     [
+      "Vulkan_Host",
+      "output buffer size",
+      "0.58"
+     ],
+     [
+      "Vulkan0",
+      "KV buffer size",
+      "324.00"
+     ],
+     [
+      "Vulkan0",
+      "compute buffer size",
+      "22.57"
+     ],
+     [
+      "Vulkan_Host",
+      "compute buffer size",
+      "10.57"
+     ]
+    ]
+   },
+   "machine_before": {
+    "time": 1798615995.8003652,
+    "free_ram_gib": 10.869,
+    "gpu_other_pct": 0.033513682188142595,
+    "gpu_process_pct": null,
+    "external_top": [
+     "program:329",
+     "program:82",
+     "program:76",
+     "program:70",
+     "program:68"
+    ],
+    "vram_total": 757571584,
+    "ram_process": 8192,
+    "shared_process": null,
+    "vram_process": null,
+    "gpu_clock_mhz": 1,
+    "mem_clock_mhz": 10,
+    "gpu_temp_c": 49,
+    "mem_temp_c": 54,
+    "hotspot_temp_c": 51,
+    "asic_power_w": null,
+    "board_power_w": 4
+   }
+  },
+  {
+   "kind": "process",
+   "block": 3,
+   "profile": "U256",
+   "load_s": 6.171999999999912,
+   "engine": {
+    "gpu_layers": 37,
+    "total_layers": 37,
+    "n_ctx": 2304,
+    "n_batch": 2048,
+    "n_ubatch": 256,
+    "thread_lines": [
+     "0.00.103.998 I cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | Vulkan : NATIVE_FP8 = 1 | ",
+     "0.05.010.070 I cmn          init: llama threadpool init, n_threads = 8"
+    ],
+    "device_lines": [
+     "0.00.084.590 I cmn  common_param:   - Vulkan0 : AMD Radeon RX 9060 XT (8144 MiB, 7275 MiB free)",
+     "0.00.160.473 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9060 XT) (unknown id) - 7270 MiB free",
+     "0.03.466.501 I load_tensors:      Vulkan0 model buffer size =  4643.78 MiB",
+     "0.04.987.963 I llama_kv_cache:    Vulkan0 KV buffer size =   324.00 MiB",
+     "0.05.009.967 I sched_reserve:    Vulkan0 compute buffer size =    45.13 MiB"
+    ],
+    "flash_attn_requested": "enabled",
+    "flash_attn_messages": [],
+    "buffers": [
+     [
+      "CPU_Mapped",
+      "model buffer size",
+      "333.84"
+     ],
+     [
+      "Vulkan0",
+      "model buffer size",
+      "4643.78"
+     ],
+     [
+      "Vulkan_Host",
+      "output buffer size",
+      "0.58"
+     ],
+     [
+      "Vulkan0",
+      "KV buffer size",
+      "324.00"
+     ],
+     [
+      "Vulkan0",
+      "compute buffer size",
+      "45.13"
+     ],
+     [
+      "Vulkan_Host",
+      "compute buffer size",
+      "21.13"
+     ]
+    ]
+   },
+   "machine_before": {
+    "time": 1798616027.8486714,
+    "free_ram_gib": 10.873,
+    "gpu_other_pct": 0.031050598338758145,
+    "gpu_process_pct": null,
+    "external_top": [
+     "program:329",
+     "program:82",
+     "program:76",
+     "program:70",
+     "program:68"
+    ],
+    "vram_total": 757571584,
+    "ram_process": 8192,
+    "shared_process": null,
+    "vram_process": null,
+    "gpu_clock_mhz": 2,
+    "mem_clock_mhz": 10,
+    "gpu_temp_c": 50,
+    "mem_temp_c": 60,
+    "hotspot_temp_c": 52,
+    "asic_power_w": null,
+    "board_power_w": 4
+   }
+  }
+ ],
+ "environment_added_after_run": {
+  "gpu": "AMD Radeon RX 9060 XT",
+  "gpu_driver": "32.0.32031.5009",
+  "radeon_software": "26.12.1",
+  "previous_driver_1a_1b": "32.0.31044.16",
+  "ollama": "0.40.26",
+  "source": "driver registry and Ollama API, read a few minutes before the run; the harness does not record these"
+ }
+}

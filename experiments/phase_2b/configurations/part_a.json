@@ -1,0 +1,13 @@
+{
+  "experiment_id": "phase2b-part-a-v1",
+  "gpu": "1002:7590",
+  "steps_mib": [512, 1024, 2048, 3072, 4096],
+  "increment_mib": 256,
+  "repetitions": 3,
+  "readings_per_level": 6,
+  "reading_interval_s": 1,
+  "total_limit_mib": 6144,
+  "min_free_ram_mib": 2048,
+  "holder_lifetime_s": 420,
+  "run_limit_s": 1500
+}

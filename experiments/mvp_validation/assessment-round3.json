@@ -1,0 +1,1449 @@
+{
+ "sample_count": 42,
+ "seconds": 57.61511826515198,
+ "idle_vram_gib": {
+  "min": 0.7549934387207031,
+  "median": 0.7549934387207031,
+  "max": 0.7549934387207031,
+  "variation": 0.0
+ },
+ "min_free_ram_gib": 10.799,
+ "mean_background_gpu_pct": 0.02890386602249791,
+ "projected_total_gib": 6.190570831298828,
+ "limit_gib": 6.5,
+ "projected_process_gib": 5.085968017578125,
+ "margin_gib": 0.349609375,
+ "observe_s": 60,
+ "min_samples": 20,
+ "admitted": true,
+ "samples": [
+  {
+   "time": 1798620785.713523,
+   "free_ram_gib": 10.812,
+   "gpu_other_pct": 0.027215160571915198,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 6,
+   "mem_clock_mhz": 14,
+   "gpu_temp_c": 38,
+   "mem_temp_c": 42,
+   "hotspot_temp_c": 39,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620787.1523798,
+   "free_ram_gib": 10.799,
+   "gpu_other_pct": 0.027051524162701977,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 5,
+   "mem_clock_mhz": 12,
+   "gpu_temp_c": 38,
+   "mem_temp_c": 42,
+   "hotspot_temp_c": 39,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620788.572732,
+   "free_ram_gib": 10.8,
+   "gpu_other_pct": 0.028078539288459235,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 0,
+   "mem_clock_mhz": 10,
+   "gpu_temp_c": 37,
+   "mem_temp_c": 42,
+   "hotspot_temp_c": 39,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620789.9516933,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.029031373151174295,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 3,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 37,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 39,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620791.3453877,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.013862050336755805,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 1,
+   "mem_clock_mhz": 10,
+   "gpu_temp_c": 37,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 38,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620792.7568774,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.06781784526906712,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 10,
+   "mem_clock_mhz": 17,
+   "gpu_temp_c": 37,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 38,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620794.1555717,
+   "free_ram_gib": 10.807,
+   "gpu_other_pct": 0.028082620134113754,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 4,
+   "mem_clock_mhz": 13,
+   "gpu_temp_c": 37,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 38,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620795.5666623,
+   "free_ram_gib": 10.807,
+   "gpu_other_pct": 0.027426866044800435,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 0,
+   "mem_clock_mhz": 13,
+   "gpu_temp_c": 36,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 38,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620796.9797056,
+   "free_ram_gib": 10.81,
+   "gpu_other_pct": 0.028471488239589546,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 2,
+   "mem_clock_mhz": 12,
+   "gpu_temp_c": 36,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 38,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620798.37631,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.02881800864994242,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 3,
+   "mem_clock_mhz": 12,
+   "gpu_temp_c": 36,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 38,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620799.7930264,
+   "free_ram_gib": 10.807,
+   "gpu_other_pct": 0.02756657490634616,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 0,
+   "mem_clock_mhz": 9,
+   "gpu_temp_c": 36,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 38,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620801.1868286,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.028396736084093058,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 1,
+   "mem_clock_mhz": 10,
+   "gpu_temp_c": 36,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 38,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620802.5931408,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.027860229709667183,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 4,
+   "mem_clock_mhz": 24,
+   "gpu_temp_c": 36,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 38,
+   "asic_power_w": null,
+   "board_power_w": 5
+  },
+  {
+   "time": 1798620804.004811,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.027524017594039406,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 3,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 36,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 37,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620805.4148912,
+   "free_ram_gib": 10.807,
+   "gpu_other_pct": 0.027630248345831103,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 4,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 35,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 37,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620806.8239858,
+   "free_ram_gib": 10.807,
+   "gpu_other_pct": 0.02761474873879019,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 6,
+   "mem_clock_mhz": 16,
+   "gpu_temp_c": 35,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 37,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620808.2344282,
+   "free_ram_gib": 10.803,
+   "gpu_other_pct": 0.02803530876095535,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 1,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 35,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 37,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620809.6428072,
+   "free_ram_gib": 10.806,
+   "gpu_other_pct": 0.04730018588785158,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 0,
+   "mem_clock_mhz": 15,
+   "gpu_temp_c": 35,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 37,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620811.0566132,
+   "free_ram_gib": 10.807,
+   "gpu_other_pct": 0.03107834149394673,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 4,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 35,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 37,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620812.4534714,
+   "free_ram_gib": 10.807,
+   "gpu_other_pct": 0.02713498485267697,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 3,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 35,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 37,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620813.8646429,
+   "free_ram_gib": 10.807,
+   "gpu_other_pct": 0.02728825309963586,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 8,
+   "mem_clock_mhz": 17,
+   "gpu_temp_c": 35,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620815.274604,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.027680332772743184,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 2,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 35,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620816.6840122,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.02756186827336609,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 0,
+   "mem_clock_mhz": 22,
+   "gpu_temp_c": 35,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620818.0799875,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.02882653179751319,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 4,
+   "mem_clock_mhz": 14,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620819.4913647,
+   "free_ram_gib": 10.809,
+   "gpu_other_pct": 0.02827158035959473,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 2,
+   "mem_clock_mhz": 10,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620820.8980806,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.027769926798157055,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 0,
+   "mem_clock_mhz": 13,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620822.2880342,
+   "free_ram_gib": 10.808,
+   "gpu_other_pct": 0.029437315539141057,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 2,
+   "mem_clock_mhz": 15,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620823.6820884,
+   "free_ram_gib": 10.809,
+   "gpu_other_pct": 0.027917209886155973,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 0,
+   "mem_clock_mhz": 75,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 7
+  },
+  {
+   "time": 1798620825.0735877,
+   "free_ram_gib": 10.809,
+   "gpu_other_pct": 0.03712451421414248,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 6,
+   "mem_clock_mhz": 15,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620826.4836874,
+   "free_ram_gib": 10.809,
+   "gpu_other_pct": 0.013283994101669406,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 4,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620827.9112973,
+   "free_ram_gib": 10.809,
+   "gpu_other_pct": 0.028102458768208376,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 0,
+   "mem_clock_mhz": 10,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620829.3198156,
+   "free_ram_gib": 10.809,
+   "gpu_other_pct": 0.028617232541434872,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 3,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620830.7400234,
+   "free_ram_gib": 10.812,
+   "gpu_other_pct": 0.027872958696749137,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 0,
+   "mem_clock_mhz": 47,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 36,
+   "asic_power_w": null,
+   "board_power_w": 7
+  },
+  {
+   "time": 1798620832.1340156,
+   "free_ram_gib": 10.81,
+   "gpu_other_pct": 0.028140468349248257,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 5,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 35,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620833.5296416,
+   "free_ram_gib": 10.81,
+   "gpu_other_pct": 0.02936084028295436,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 4,
+   "mem_clock_mhz": 12,
+   "gpu_temp_c": 34,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 35,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620834.9248402,
+   "free_ram_gib": 10.81,
+   "gpu_other_pct": 0.014301200075271555,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 8,
+   "mem_clock_mhz": 20,
+   "gpu_temp_c": 33,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 35,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620836.3314662,
+   "free_ram_gib": 10.81,
+   "gpu_other_pct": 0.02619658633013957,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 3,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 33,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 35,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620837.7318895,
+   "free_ram_gib": 10.81,
+   "gpu_other_pct": 0.02766132297944308,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 3,
+   "mem_clock_mhz": 11,
+   "gpu_temp_c": 33,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 35,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620839.1253405,
+   "free_ram_gib": 10.81,
+   "gpu_other_pct": 0.02834301901248528,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 0,
+   "mem_clock_mhz": 9,
+   "gpu_temp_c": 33,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 35,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620840.540565,
+   "free_ram_gib": 10.81,
+   "gpu_other_pct": 0.03792191853173948,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 4,
+   "mem_clock_mhz": 14,
+   "gpu_temp_c": 33,
+   "mem_temp_c": 36,
+   "hotspot_temp_c": 35,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620841.9326057,
+   "free_ram_gib": 10.81,
+   "gpu_other_pct": 0.02894957592501155,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 2,
+   "mem_clock_mhz": 19,
+   "gpu_temp_c": 33,
+   "mem_temp_c": 32,
+   "hotspot_temp_c": 35,
+   "asic_power_w": null,
+   "board_power_w": 4
+  },
+  {
+   "time": 1798620843.3286412,
+   "free_ram_gib": 10.813,
+   "gpu_other_pct": 0.02733641238739021,
+   "gpu_process_pct": null,
+   "external_top": [
+    "program:6513",
+    "program:97",
+    "program:82",
+    "program:70",
+    "program:67"
+   ],
+   "adapters": {
+    "luid_0x00000000_0x0000de13_phys_0": {
+     "shared": 63479808,
+     "dedicated": 810668032
+    },
+    "luid_0x00000000_0x0000fce1_phys_0": {
+     "shared": 8192,
+     "dedicated": 0
+    }
+   },
+   "vram_total": 810668032,
+   "ram_process": 8192,
+   "shared_process": null,
+   "vram_process": null,
+   "gpu_clock_mhz": 3,
+   "mem_clock_mhz": 13,
+   "gpu_temp_c": 33,
+   "mem_temp_c": 32,
+   "hotspot_temp_c": 35,
+   "asic_power_w": null,
+   "board_power_w": 4
+  }
+ ]
+}

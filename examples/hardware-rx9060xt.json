@@ -1,0 +1,16 @@
+{
+ "kind": "autotuner-hardware",
+ "os": "Windows 11 (example)",
+ "gpu": "AMD Radeon RX 9060 XT",
+ "vendor_id": 4098,
+ "driver": "32.0.32031.5009",
+ "backend": "vulkan",
+ "vram_mib": 8144,
+ "vram_used_mib": 723,
+ "ram_mib": 16302,
+ "ram_free_mib": 9000,
+ "physical_cores": 8,
+ "vram_limit_mib": 6656,
+ "min_free_ram_mib": 2048,
+ "note": "Example: the development machine. The limits are this project's own safety limits, not general defaults. vram_used_mib is the highest value before a recovery run."
+}

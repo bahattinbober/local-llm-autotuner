@@ -1,0 +1,29 @@
+{
+ "note": "Datasets for the autotuner. The harness did not record the driver in Phase 1; the source of each value is given.",
+ "datasets": {
+  "phase-1a": {
+   "manifest": "phase_1/manifests/20261229-111837.json",
+   "rows": "phase_1/processed/20261229-111837-rows.jsonl",
+   "driver": "32.0.31044.16",
+   "driver_source": "docs/architecture/ENVIRONMENT_INVENTORY.md"
+  },
+  "phase-1b": {
+   "manifest": "phase_1b/manifests/20261229-115022.json",
+   "rows": "phase_1b/processed/20261229-115022-rows.jsonl",
+   "driver": "32.0.31044.16",
+   "driver_source": "docs/architecture/ENVIRONMENT_INVENTORY.md"
+  },
+  "phase-1b-recovery": {
+   "manifest": "phase_1b_recovery/public/20261230-102753-manifest.json",
+   "rows": "phase_1b_recovery/public/20261230-102753-rows.jsonl",
+   "driver": "32.0.32031.5009",
+   "driver_source": "added to the manifest by hand after the run"
+  },
+  "mvp-validation": {
+   "manifest": "mvp_validation/manifest.json",
+   "rows": "mvp_validation/rows.jsonl",
+   "driver": "32.0.32031.5009",
+   "driver_source": "manifest"
+  }
+ }
+}

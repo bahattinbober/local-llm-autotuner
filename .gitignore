@@ -1,0 +1,46 @@
+# Model weights and large binaries
+*.gguf
+*.safetensors
+models/
+bin/
+
+# Raw benchmark output: may contain local paths and host names
+runs/
+*.log
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local tools and OS files
+.claude/settings.local.json
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Raw experiment output stays local (engine logs contain local paths)
+experiments/*/raw/
+
+# Compiled helpers; build them with build.ps1
+experiments/phase_2b/build/
+
+# Originals that name background programs; the published copies are in public/
+experiments/phase_1b_recovery/manifests/20261230-102753.json
+experiments/phase_1b_recovery/processed/20261230-102753-rows.jsonl
+experiments/phase_1b_recovery/processed/20261230-102753-assessment.json
+experiments/phase_1b_recovery/processed/assess-20261230-102431.json
+
+# Package builds
+build/
+dist/
+*.egg-info/

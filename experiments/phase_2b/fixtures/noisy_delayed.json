@@ -1,0 +1,1 @@
+{"synthetic": true, "description": "Full reaction after 4 s, with 10 MiB of noise", "scenario": {"response": 1, "lag_s": 4, "noise": 10}}

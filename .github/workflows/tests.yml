@@ -1,0 +1,31 @@
+# Offline tests only. No model, no GPU, no native helper.
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  autotuner:
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -v
+      - run: python -m autotuner recommend --results phase-1a --goal balanced
+      - run: pip install . && autotuner --version
+  harness:
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        folder: [phase_1, phase_2b]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest -v
+        working-directory: experiments/${{ matrix.folder }}

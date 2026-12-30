@@ -1,0 +1,1 @@
+{"synthetic": true, "description": "No reaction until 2 GiB are held, then full reaction", "scenario": {"response": 1, "threshold": 2048}}

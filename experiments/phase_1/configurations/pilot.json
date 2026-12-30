@@ -1,0 +1,59 @@
+{
+  "experiment_id": "phase1-pilot-v1",
+  "server_dir": "%LOCALAPPDATA%/Programs/Ollama/lib/ollama",
+  "server_exe": "llama-server.exe",
+  "server_sha256": "92a460dda6ca7c0f19d1ca638c3a28872f55106096f4dd1840afc4875883f1fd",
+  "vulkan_dll": "vulkan/ggml-vulkan.dll",
+  "vulkan_sha256": "455b67058941f61ab00101fc87a34bd8fe9b25e9c2f0cc196b3ef50ce58ca076",
+  "engine_commit": "868803eb5",
+  "model_path": "%USERPROFILE%/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+  "model_sha256": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+  "model_name": "qwen3:4b (Qwen3 4B Thinking 2507, Q4_K_M)",
+  "port": 18471,
+  "common_args": [
+    "--ctx-size", "8448", "--parallel", "1",
+    "--cache-type-k", "f16", "--cache-type-v", "f16",
+    "--no-cache-prompt", "--cache-ram", "0",
+    "--spec-type", "none", "--no-ui", "--offline",
+    "--log-verbosity", "4"
+  ],
+  "profiles": {
+    "A": {
+      "label": "engine defaults (fit on, automatic GPU layers and flash attention)",
+      "args": [],
+      "expected_gpu_layers": 37
+    },
+    "B": {
+      "label": "explicit full GPU, flash attention off",
+      "args": ["--fit", "off", "--gpu-layers", "99", "--batch-size", "2048", "--ubatch-size", "512", "--flash-attn", "off", "--threads", "8"],
+      "expected_gpu_layers": 37
+    },
+    "C": {
+      "label": "partial offload, 24 layers on GPU, flash attention on",
+      "args": ["--fit", "off", "--gpu-layers", "24", "--batch-size", "2048", "--ubatch-size", "512", "--flash-attn", "on", "--threads", "8"],
+      "expected_gpu_layers": 24
+    }
+  },
+  "generated_tokens": 128,
+  "smoke": {"depth": 64, "generated_tokens": 16},
+  "warmup": {"depth": 512, "generated_tokens": 16},
+  "blocks": [
+    {"profiles": ["A", "B", "C"], "depths": [512, 8192, 4096]},
+    {"profiles": ["C", "B", "A"], "depths": [4096, 512, 8192]}
+  ],
+  "limits": {
+    "session_s": 1500,
+    "load_s": 120,
+    "request_s": 240,
+    "idle_wait_s": 180,
+    "pause_s": 10,
+    "min_start_ram_gib": 5.0,
+    "min_free_ram_gib": 2.0,
+    "max_start_vram_gib": 2.0,
+    "max_vram_gib": 6.5,
+    "max_process_shared_gib": 2.0,
+    "max_background_gpu_pct": 10.0,
+    "telemetry_silence_s": 20
+  },
+  "analysis": {"practical_margin": 0.10, "cliff_ratio": 1.5, "max_drift": 0.10}
+}

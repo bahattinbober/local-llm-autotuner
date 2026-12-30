@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 720" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#666666">
+<rect width="980" height="720" fill="#ffffff"/>
+<text x="40" y="30" font-size="17" font-weight="600" fill="#191919">Three microbatch sizes by populated context depth</text>
+<text x="40" y="50">Measured, Qwen3 8B Q4_K_M, RX 9060 XT, Vulkan. Dots: the three runs. Lines: their mean. Capacity fixed at 2304 tokens.</text>
+<circle cx="45" cy="73" r="5" fill="#257de0"/><text x="56" y="77" fill="#191919">U128: microbatch 128</text>
+<circle cx="255" cy="73" r="5" fill="#f47230"/><text x="266" y="77" fill="#191919">U256: microbatch 256</text>
+<circle cx="465" cy="73" r="5" fill="#00b894"/><text x="476" y="77" fill="#191919">U512: microbatch 512</text>
+<text x="45" y="114" font-size="13" font-weight="600" fill="#191919">Decode speed (tokens/s)</text>
+<line x1="80" x2="420" y1="340.0" y2="340.0" stroke="#c2c2c2"/>
+<text x="72" y="344.0" text-anchor="end">0</text>
+<line x1="80" x2="420" y1="287.5" y2="287.5" stroke="#e7e7e7"/>
+<text x="72" y="291.5" text-anchor="end">30</text>
+<line x1="80" x2="420" y1="235.0" y2="235.0" stroke="#e7e7e7"/>
+<text x="72" y="239.0" text-anchor="end">60</text>
+<line x1="80" x2="420" y1="182.5" y2="182.5" stroke="#e7e7e7"/>
+<text x="72" y="186.5" text-anchor="end">90</text>
+<line x1="80" x2="420" y1="130.0" y2="130.0" stroke="#e7e7e7"/>
+<text x="72" y="134.0" text-anchor="end">120</text>
+<text x="165.0" y="358" text-anchor="middle">512</text>
+<text x="250.0" y="358" text-anchor="middle">1024</text>
+<text x="420.0" y="358" text-anchor="middle">2048</text>
+<text x="250.0" y="376" text-anchor="middle">Prompt tokens in context</text>
+<polyline points="165.0,238.7 250.0,240.0 420.0,242.8" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="165.0" cy="238.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="238.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="238.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="240.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="239.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="240.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="242.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="242.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="242.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<polyline points="165.0,238.9 250.0,240.2 420.0,243.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="165.0" cy="238.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="238.9" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="239.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="240.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="240.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="240.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="243.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="243.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="242.9" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<polyline points="165.0,239.6 250.0,240.8 420.0,243.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="165.0" cy="239.3" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="239.4" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="240.0" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="240.7" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="240.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="241.0" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="243.4" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="243.5" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="243.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<text x="430.0" y="246.8" fill="#191919">U128 56</text>
+<text x="430.0" y="260.8" fill="#191919">U256 55</text>
+<text x="430.0" y="274.8" fill="#191919">U512 55</text>
+<text x="515" y="114" font-size="13" font-weight="600" fill="#191919">Prefill speed (tokens/s, whole prompt)</text>
+<line x1="550" x2="890" y1="340.0" y2="340.0" stroke="#c2c2c2"/>
+<text x="542" y="344.0" text-anchor="end">0</text>
+<line x1="550" x2="890" y1="287.5" y2="287.5" stroke="#e7e7e7"/>
+<text x="542" y="291.5" text-anchor="end">750</text>
+<line x1="550" x2="890" y1="235.0" y2="235.0" stroke="#e7e7e7"/>
+<text x="542" y="239.0" text-anchor="end">1500</text>
+<line x1="550" x2="890" y1="182.5" y2="182.5" stroke="#e7e7e7"/>
+<text x="542" y="186.5" text-anchor="end">2250</text>
+<line x1="550" x2="890" y1="130.0" y2="130.0" stroke="#e7e7e7"/>
+<text x="542" y="134.0" text-anchor="end">3000</text>
+<text x="635.0" y="358" text-anchor="middle">512</text>
+<text x="720.0" y="358" text-anchor="middle">1024</text>
+<text x="890.0" y="358" text-anchor="middle">2048</text>
+<text x="720.0" y="376" text-anchor="middle">Prompt tokens in context</text>
+<polyline points="635.0,186.6 720.0,186.5 890.0,190.4" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="635.0" cy="183.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="186.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="189.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="186.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="186.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="186.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="189.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="191.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="190.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<polyline points="635.0,178.4 720.0,177.1 890.0,181.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="635.0" cy="177.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="177.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="179.7" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="176.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="178.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="177.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="180.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="181.3" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="181.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<polyline points="635.0,178.3 720.0,176.1 890.0,179.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="635.0" cy="176.1" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="179.8" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="179.0" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="176.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="175.4" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="176.3" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="178.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="180.4" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="179.1" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<text x="900.0" y="211.3" fill="#191919">U128 2138</text>
+<text x="900.0" y="197.3" fill="#191919">U256 2272</text>
+<text x="900.0" y="183.3" fill="#191919">U512 2295</text>
+<text x="45" y="414" font-size="13" font-weight="600" fill="#191919">Engine time per request (s)</text>
+<line x1="80" x2="420" y1="640.0" y2="640.0" stroke="#c2c2c2"/>
+<text x="72" y="644.0" text-anchor="end">0</text>
+<line x1="80" x2="420" y1="587.5" y2="587.5" stroke="#e7e7e7"/>
+<text x="72" y="591.5" text-anchor="end">5</text>
+<line x1="80" x2="420" y1="535.0" y2="535.0" stroke="#e7e7e7"/>
+<text x="72" y="539.0" text-anchor="end">10</text>
+<line x1="80" x2="420" y1="482.5" y2="482.5" stroke="#e7e7e7"/>
+<text x="72" y="486.5" text-anchor="end">15</text>
+<line x1="80" x2="420" y1="430.0" y2="430.0" stroke="#e7e7e7"/>
+<text x="72" y="434.0" text-anchor="end">20</text>
+<text x="165.0" y="658" text-anchor="middle">512</text>
+<text x="250.0" y="658" text-anchor="middle">1024</text>
+<text x="420.0" y="658" text-anchor="middle">2048</text>
+<text x="250.0" y="676" text-anchor="middle">Prompt tokens in context</text>
+<polyline points="165.0,614.5 250.0,611.8 420.0,605.9" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="165.0" cy="614.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="614.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="614.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="611.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="611.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="611.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="606.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="605.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="605.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<polyline points="165.0,614.6 250.0,612.0 420.0,606.5" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="165.0" cy="614.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="614.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="614.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="612.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="612.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="612.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="606.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="606.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="606.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<polyline points="165.0,614.4 250.0,611.9 420.0,606.4" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="165.0" cy="614.5" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="614.5" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="165.0" cy="614.3" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="611.9" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="611.9" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="250.0" cy="611.8" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="606.5" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="606.4" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="420.0" cy="606.4" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<text x="430.0" y="609.9" fill="#191919">U128 3.2</text>
+<text x="430.0" y="637.9" fill="#191919">U256 3.2</text>
+<text x="430.0" y="623.9" fill="#191919">U512 3.2</text>
+<text x="515" y="414" font-size="13" font-weight="600" fill="#191919">Peak dedicated GPU memory, our process (GiB)</text>
+<line x1="550" x2="890" y1="640.0" y2="640.0" stroke="#c2c2c2"/>
+<text x="542" y="644.0" text-anchor="end">0</text>
+<line x1="550" x2="890" y1="587.5" y2="587.5" stroke="#e7e7e7"/>
+<text x="542" y="591.5" text-anchor="end">1.5</text>
+<line x1="550" x2="890" y1="535.0" y2="535.0" stroke="#e7e7e7"/>
+<text x="542" y="539.0" text-anchor="end">3</text>
+<line x1="550" x2="890" y1="482.5" y2="482.5" stroke="#e7e7e7"/>
+<text x="542" y="486.5" text-anchor="end">4.5</text>
+<line x1="550" x2="890" y1="430.0" y2="430.0" stroke="#e7e7e7"/>
+<text x="542" y="434.0" text-anchor="end">6</text>
+<text x="635.0" y="658" text-anchor="middle">512</text>
+<text x="720.0" y="658" text-anchor="middle">1024</text>
+<text x="890.0" y="658" text-anchor="middle">2048</text>
+<text x="720.0" y="676" text-anchor="middle">Prompt tokens in context</text>
+<polyline points="635.0,466.6 720.0,466.6 890.0,466.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="635.0" cy="466.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="466.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="466.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="466.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="466.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="466.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="466.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="466.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="466.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<polyline points="635.0,465.2 720.0,465.5 890.0,465.5" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="635.0" cy="464.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="465.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="465.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="465.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="465.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="465.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="465.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="465.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="465.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<polyline points="635.0,463.6 720.0,463.6 890.0,463.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="635.0" cy="463.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="463.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="635.0" cy="463.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="463.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="463.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="720.0" cy="463.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="463.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="462.8" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<circle cx="890.0" cy="463.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2" paint-order="stroke"/>
+<text x="900.0" y="495.3" fill="#191919">U128 4.96</text>
+<text x="900.0" y="481.3" fill="#191919">U256 4.99</text>
+<text x="900.0" y="467.3" fill="#191919">U512 5.05</text>
+</svg>
