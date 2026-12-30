@@ -260,8 +260,7 @@ Paketi internetten bir şey indirmeden kurduk.
 | Kayıtlarda program adları vardı | Harness teşhis için topluyordu | Asıl dosya korunur, temiz kopya yayımlanır |
 | `autotuner.exe` engellendi | İmzasız başlatıcı, Smart App Control | `python -m autotuner`; ayar değiştirilmedi |
 
-**Çözülmeyenler:** formül başka modelde sınanmadı; native VRAMGuard engelli; GitHub CI hiç
-çalışmadı.
+**Çözülmeyenler:** formül başka modelde sınanmadı; native VRAMGuard engelli.
 
 ---
 

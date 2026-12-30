@@ -352,3 +352,9 @@ States: ACCEPTED (from the directive or approved), PROPOSED (needs the owner).
 - **State:** ACCEPTED
 - **Decision:** the MVP learning, implementation and test reports were renamed to `FINAL_*` and
   extended, to avoid two versions of the same report.
+
+## D-048 Publication
+- **State:** ACCEPTED by the owner on 2026-12-30
+- **Evidence:** public repository created, all 126 files identical to the local commit, first CI
+  run passed without changes to code or tests.
+- **Condition for the tag:** CI must also pass for the commit that is tagged.

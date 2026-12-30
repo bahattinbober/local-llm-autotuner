@@ -9,9 +9,8 @@ Tarih: 2026-12-30
 | Çevrimdışı MVP | Tamamlandı |
 | Donanım doğrulaması | Onaylanan kapsamda tamamlandı: tek model, tek iş yükü, tek oturum |
 | Paket | Linux'ta tamam. Windows'ta `python -m autotuner` çalışıyor; `autotuner.exe` engellenebilir |
-| GitHub CI | **Doğrulanmadı**, hiç çalışmadı |
-| Yayın hazırlığı | Yerelde tamamlandı: MIT lisansı ve ilk commit |
-| Yayın | Yapılmadı |
+| GitHub CI | [İlk çalışmada geçti](https://github.com/bahattinbober/local-llm-autotuner/actions/runs/52720594555): 4/4 iş; 8 native test atlandı |
+| Yayın | [GitHub deposu](https://github.com/bahattinbober/local-llm-autotuner) herkese açık, sürüm v0.1.0 |
 
 ## 2. Son ölçümün sonucu: pratik eşdeğerlik
 `qwen3:8b`, bağlam 2304, prompt 1024, yanıt 128 token:
@@ -56,7 +55,6 @@ asistanı yazdı, deneyleri de o çalıştırdı. Bahattin Böber hedefleri ve s
 stratejik kararları verdi, aşamaları ve GPU oturumlarını onayladı.
 
 ## 7. Kalan işler
-1. Yayın onayı: uzak depo oluşturma ve push.
-2. GitHub CI'ın ilk çalışması.
+Zorunlu iş kalmadı.
 
 Ayrıntı: [RELEASE_READINESS.md](RELEASE_READINESS.md). Yeni bir araştırma aşaması önerilmiyor.

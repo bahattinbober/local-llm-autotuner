@@ -16,9 +16,8 @@ Tarih: 2026-12-30. Mod: DEVELOPMENT MODE.
 | **AutoTuner MVP** | Çevrimdışı ve tek canlı oturumla doğrulandı: 10/10 geçerli, pratik eşdeğerlik |
 
 ## Bekleyenler (proje sahibi)
-1. GitHub deposu oluşturma, push ve sürüm için ayrı onay. Komutlar:
-   [yayın hazırlığı](docs/RELEASE_READINESS.md). İlk yerel commit için `git log`; remote yok.
-2. Push sonrasında ilk CI sonucuna bakmak.
+Zorunlu iş yok. Proje [GitHub](https://github.com/bahattinbober/local-llm-autotuner)'da yayında, sürüm v0.1.0. Yeni commit, push ve sürüm için
+yine ayrı onay gerekir.
 
 Lisans: MIT, Copyright (c) 2026 Bahattin Böber.
 

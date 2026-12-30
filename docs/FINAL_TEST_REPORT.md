@@ -28,10 +28,16 @@ publication.
 
 ## GitHub Actions
 
-**Never executed by GitHub.** The commands of the workflow passed locally in the clean copy,
-except `pip install .`, which was replaced by the offline wheel. The YAML was read, not
-validated with a parser. The harness tests need Windows counters and may behave differently on
-a hosted runner.
+[First run](https://github.com/bahattinbober/local-llm-autotuner/actions/runs/52720594555), commit `59e6029`: all 4 jobs passed.
+
+| Job | Result |
+|---|---|
+| AutoTuner, Ubuntu and Windows | 58 passed each; `pip install .` and the `autotuner` command worked |
+| Phase 1 harness and fingerprint, Windows | 43 passed |
+| Phase 2B, Windows | 30 passed, **8 skipped as BLOCKED** |
+
+These are offline tests. CI has no suitable GPU and proves nothing about speed or GPU memory.
+GitHub warns that the two actions target the outdated Node.js 20; they still run.
 
 ## What the AutoTuner tests cover
 

@@ -1,21 +1,20 @@
 # Release Readiness
 
-2026-12-30. **Locally ready. Publication needs separate owner approval.**
+2026-12-30. **Published as v0.1.0:** https://github.com/bahattinbober/local-llm-autotuner
 
 | Area | State |
 |---|---|
 | Offline MVP | Complete |
 | Hardware validation | Complete for the approved scope: one model, one workload, one session |
 | Package | Complete on Linux. Windows: works through `python -m autotuner`; the launcher may be blocked |
-| GitHub CI | **Unverified**: never executed by GitHub |
-| Release preparation | Complete locally: MIT license, reviewed first commit |
-| Public release | Not performed |
+| GitHub CI | [First run passed](https://github.com/bahattinbober/local-llm-autotuner/actions/runs/52720594555), 4 of 4 jobs; 8 native tests skipped as BLOCKED |
+| Release preparation | Complete: MIT license, reviewed files |
+| Public release | v0.1.0, approved by the owner on 2026-12-30 |
 
 ## Open items
 
-1. **Owner approval** to create the repository and push.
-2. **First CI run** after the push. Do not add a passing badge before that. The harness tests
-   may need changes for a hosted Windows runner.
+None required for this release. Later: update the two GitHub actions when versions for a newer
+Node.js are chosen.
 
 ## Licensing review
 
@@ -71,24 +70,3 @@ Not public: `runs/`, `experiments/*/raw/`, the four original files, `.claude/` l
 > **Known limits:** measured on one Windows PC with a Radeon RX 9060 XT and two Qwen3 models.
 > No configuration clearly beat the engine's own choice. Output quality is not evaluated. On
 > Windows, use `python -m autotuner`, because Smart App Control may block the launcher.
-
-## Publication commands
-
-Not executed; each needs explicit approval. `OWNER` is the GitHub account.
-
-```
-gh repo create OWNER/local-llm-autotuner --public --source . --remote origin --description "Explainable llama.cpp configuration tuning for local LLMs: memory prediction, Pareto selection and honest benchmarks. Windows, AMD, Vulkan."
-git push -u origin main
-gh repo edit OWNER/local-llm-autotuner --add-topic llama-cpp,local-llm,llm-inference,benchmarking,performance-tuning,vulkan,amd-gpu,gguf,pareto,python
-gh run watch
-```
-
-Only after CI was checked:
-
-```
-git tag -a v0.1.0 -m "v0.1.0"
-git push origin v0.1.0
-gh release create v0.1.0 --title "v0.1.0" --notes-file NOTES.md
-```
-
-`NOTES.md` is a temporary file with the release notes above.

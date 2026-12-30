@@ -1,6 +1,6 @@
 # CV Project Summary
 
-Every statement is backed by this repository. Add the link only after publication.
+Every statement is backed by this repository: https://github.com/bahattinbober/local-llm-autotuner
 
 ## English
 
@@ -33,5 +33,5 @@ olduğunu gösterdi.
 - The code was written with an AI assistant. Say so if asked, and use "built" only for parts you
   can explain. Start with the study order in [FINAL_LEARNING_TR.md](FINAL_LEARNING_TR.md).
 - Do not claim: a faster inference engine, a new algorithm, general AMD support, users,
-  verified CI, or VRAMGuard as a working product.
+  GPU tests in CI (it runs offline tests only), or VRAMGuard as a working product.
 - Good interview story: "The tuner could not beat the default. Here is how I know."
